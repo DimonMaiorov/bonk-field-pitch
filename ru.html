@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BONK FIELD | Питч для Steam-издателя</title>
+  <meta name="description" content="BONK FIELD — инкрементальная игра от первого лица. Отправляй дурачков в нокаут, нанимай бригаду и строй конвейеры на целой планете.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BONK FIELD | Питч для Steam-издателя">
+  <meta property="og:description" content="100 080 дурачков. Два кулака. Целая планета, которую предстоит расчистить.">
+  <meta property="og:image" content="https://dimonmaiorov.github.io/bonk-field-pitch/assets/hero.webp">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ru" href="ru.html">
+  <link rel="icon" href="assets/golden-goof.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="pitch.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержанию</a>
+  <header class="topbar" id="top">
+    <div class="shell nav-inner">
+      <a class="brand" href="#main"><strong>BONK</strong> FIELD</a>
+      <nav class="nav-links" aria-label="Разделы питча">
+        <a href="#trailer">Трейлер</a><a href="#gameplay">Геймплей</a><a href="#world">Планета</a><a href="#publishing">Издателю</a>
+      </nav>
+      <nav class="languages" aria-label="Язык">
+        <a href="index.html" hreflang="en" lang="en" data-language>EN</a><span aria-current="page" lang="ru">RU</span>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="game-title">
+      <img class="hero-art" src="assets/hero.webp" width="1280" height="720" alt="" fetchpriority="high">
+      <div class="shell hero-copy">
+        <h1 id="game-title"><img src="assets/logo.webp" width="837" height="294" alt="BONK FIELD"></h1>
+        <p class="platform">Инкрементал от первого лица · PC / Steam</p>
+        <h2>100 080 дурачков.<br><strong>Два кулака.</strong></h2>
+        <p class="intro">На первого дурачка уходит десять ударов. Вскоре ты уже нанимаешь бригаду, грузишь кузова и тянешь конвейеры прямо в толпу.</p>
+        <a class="action" href="#trailer" data-play-trailer><span class="play-shape" aria-hidden="true"></span> Смотреть трейлер</a>
+      </div>
+    </section>
+
+    <section class="trailer" id="trailer" aria-labelledby="trailer-title">
+      <div class="shell">
+        <div class="trailer-heading">
+          <h2 class="section-title compact" id="trailer-title">Геймплейный трейлер</h2>
+          <a class="external" href="https://youtu.be/-oAqTiL9xKM" target="_blank" rel="noopener">Смотреть на YouTube</a>
+        </div>
+        <div class="player">
+          <a href="assets/bonk-field-trailer.mp4" data-play-trailer aria-label="Воспроизвести геймплейный трейлер BONK FIELD">
+            <img src="assets/trailer-poster.webp" width="1280" height="720" alt="" loading="lazy">
+            <span class="play-button" aria-hidden="true"><span class="play-shape"></span></span>
+          </a>
+          <video controls playsinline preload="none" poster="assets/trailer-poster.webp" aria-label="Геймплейный трейлер BONK FIELD" hidden>
+            <source src="assets/bonk-field-trailer.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="loop" id="gameplay" aria-labelledby="loop-title">
+      <div class="shell">
+        <h2 class="section-title" id="loop-title">От первого удара <em>до конвейера.</em></h2>
+        <p class="subline">За нокауты дают опыт для прокачки бойца, а за доставку платят монетами. На них можно нанять бригаду и купить технику для цеха.</p>
+        <ol class="loop-grid">
+          <li>
+            <img src="assets/gallery-2.webp" width="1280" height="720" alt="Драка от первого лица на лугу среди дурачков и помощников" loading="lazy">
+            <div class="loop-copy"><h3>Отправляй в нокаут</h3><p>Усиливай кулаки, запускай дурачка в целый ряд или обрушивайся на толпу ударом с высоты.</p></div>
+          </li>
+          <li>
+            <img class="delivery-art" src="assets/gallery-1.webp" width="1280" height="720" alt="Рабочий несёт дурачка через поле" loading="lazy">
+            <div class="loop-copy"><h3>Тащи в цех</h3><p>Первых дурачков понесёшь сам. Сдаёшь тушку в цех, и из трубы сыплются монеты.</p></div>
+          </li>
+          <li>
+            <img src="assets/gallery-4.webp" width="1280" height="720" alt="Загруженный конвейер идёт прямо через толпу дурачков" loading="lazy">
+            <div class="loop-copy"><h3>Нанимай бригаду</h3><p>Собери до 20 помощников. Отправь их в драку или поручи им доставку, пока сам расчищаешь поле.</p></div>
+          </li>
+        </ol>
+        <div class="transport-detail">
+          <img src="assets/gallery-3.webp" width="1280" height="720" alt="Синий грузовик с дурачками подъехал к цеху" loading="lazy">
+          <div><h3>Прокладывай свои маршруты.</h3><p>Строй дороги для грузовиков и соединяй конвейерами поле с цехом. Чем дальше заходишь в толпу, тем важнее становится доставка.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="scale" id="world" aria-labelledby="world-title">
+      <div class="shell">
+        <div class="scale-grid">
+          <figure class="scale-image"><img src="assets/gallery-5.webp" width="1280" height="720" alt="Планета BONK FIELD с четырьмя разноцветными морями дурачков" loading="lazy"></figure>
+          <div class="scale-copy">
+            <h2 class="feature-title" id="world-title">Четыре моря.<br><em>Одна планета.</em></h2>
+            <p>Выбирай море, пробивайся через толпу и смотри с орбиты, сколько планеты ещё предстоит расчистить.</p>
+            <p>Позови друга и расчищайте одно поле вдвоём. У каждого свои монеты, улучшения и бригада.</p>
+          </div>
+        </div>
+        <dl class="fact-strip">
+          <div><dt>Платформа</dt><dd>Windows PC · планируем Steam</dd></div>
+          <div><dt>Режимы</dt><dd>Одиночная кампания · кооп на двоих</dd></div>
+          <div><dt>Стадия разработки</dt><dd>Играбельный прототип для Windows</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="final" id="publishing" aria-labelledby="publish-title">
+      <div class="shell final-inner">
+        <div>
+          <h2 id="publish-title">Вместе <em>в Steam.</em></h2>
+          <p>Ищем издателя, который поможет BONK FIELD найти свою аудиторию в Steam и подготовить запуск игры.</p>
+          <p class="references">Наши ориентиры — наём и рост бригады в <a href="https://store.steampowered.com/app/1473350/Gnorp_Apologue/">(the) Gnorp Apologue</a> и строительство конвейеров от первого лица в <a href="https://store.steampowered.com/app/526870/Satisfactory/">Satisfactory</a>.</p>
+        </div>
+        <div class="character-stage" aria-hidden="true">
+          <img src="assets/fighter.webp" width="204" height="540" alt="" loading="lazy">
+          <img src="assets/goof.webp" width="534" height="623" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell">
+    <a class="brand" href="#main"><strong>BONK</strong> FIELD</a>
+    <p class="credit">Музыка трейлера — Кевин Маклауд. <a href="https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400016">«The Builder»</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </div></footer>
+</body>
+</html>
